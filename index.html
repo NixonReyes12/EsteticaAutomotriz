@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estética Automotriz Coronado | Autolavado y Detallado en San Antonio de Coronado</title>
+<meta name="description" content="Autolavado y detallado automotriz en San Antonio de Coronado. Protección contra lluvia y barro, hidrosellado y detailing premium. Cotizá en línea y agendá por WhatsApp.">
+<meta name="theme-color" content="#0F1115">
+<meta property="og:title" content="Estética Automotriz Coronado">
+<meta property="og:description" content="Cotizá tu lavado o detallado en segundos y agendá por WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1115'/%3E%3Cpath d='M32 10c9 12 15 19 15 28a15 15 0 0 1-30 0c0-9 6-16 15-28z' fill='%23E11D48'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoWash","name":"Estética Automotriz Coronado","address":{"@type":"PostalAddress","streetAddress":"200 m oeste del Servicentro El Trapiche","addressLocality":"San Antonio de Coronado","addressCountry":"CR"},"openingHours":"Mo-Sa 08:00-18:00"}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="Estética Automotriz Coronado">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>Estética Automotriz <b>Coronado</b></span>
+  </a>
+  <a class="btn btn-sm btn-wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="pin"><span class="pin-dot" aria-hidden="true"></span>San Antonio de Coronado • 200 m oeste de Servicentro El Trapiche</p>
+      <h1>La lluvia y el barro de Coronado no tienen que arruinar tu pintura.</h1>
+      <p class="lead">Lavado y detallado con productos pH neutro, sellado repelente al agua y atención rápida. Armá tu combo, mirá el precio al instante y agendá por WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#cotizador" data-scroll>Cotizar mi vehículo ahora</a>
+        <a class="btn btn-ghost" data-maps href="#" target="_blank" rel="noopener">Cómo llegar (Waze / Maps)</a>
+      </div>
+      <ul class="trust">
+        <li>3 bahías de detallado</li>
+        <li>Productos pH neutro</li>
+        <li>Pago con SINPE Móvil</li>
+      </ul>
+    </div>
+    <div class="hero-card" aria-hidden="true">
+      <div class="gauge">
+        <span class="gauge-label">Repelencia al agua</span>
+        <div class="drops"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="gauge-note">Hidrosellado para clima húmedo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cotizador">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Armá tu combo y cotizá</h2>
+      <p>Los precios se ajustan según el tamaño de tu vehículo. El total es un estimado; lo confirmamos al recibirlo.</p>
+    </div>
+
+    <div class="quoter">
+      <div class="steps">
+        <section class="step" aria-labelledby="s1">
+          <h3 id="s1"><span class="num">1</span>Tipo de vehículo</h3>
+          <div class="opts opts-3" id="vehicles" role="radiogroup" aria-labelledby="s1"></div>
+        </section>
+        <section class="step" aria-labelledby="s2">
+          <h3 id="s2"><span class="num">2</span>Servicio principal</h3>
+          <div class="opts" id="services" role="radiogroup" aria-labelledby="s2"></div>
+        </section>
+        <section class="step" aria-labelledby="s3">
+          <h3 id="s3"><span class="num">3</span>Servicios adicionales <small>(opcional)</small></h3>
+          <div class="opts" id="extras"></div>
+        </section>
+      </div>
+
+      <aside class="summary" id="resumen" aria-labelledby="s4">
+        <h3 id="s4"><span class="num">4</span>Tu resumen</h3>
+        <dl class="sum-list">
+          <div><dt>Vehículo</dt><dd id="sumVehicle">—</dd></div>
+          <div><dt>Servicio</dt><dd id="sumService">Elegí un servicio</dd></div>
+        </dl>
+        <p class="sum-sub">Extras</p>
+        <ul class="sum-extras" id="sumExtras"><li class="muted">Sin extras</li></ul>
+        <div class="total">
+          <span>Total estimado</span>
+          <strong id="sumTotal">₡0</strong>
+        </div>
+        <p class="total-note" id="totalNote"></p>
+        <div class="fields">
+          <label>Tu nombre (opcional)<input type="text" id="cName" placeholder="Ej. María" autocomplete="name"></label>
+          <label>Día preferido
+            <select id="cDay">
+              <option>Hoy</option>
+              <option>Entre semana (L-J)</option>
+              <option>Viernes</option>
+              <option>Fin de semana</option>
+              <option>Por definir</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn-wa btn-block" id="btnWa" type="button">Agendar por WhatsApp</button>
+        <p class="fine">Se abrirá WhatsApp con tu pedido listo para enviar.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="beneficios">
+  <div class="wrap">
+    <div class="sec-head"><h2>Hecho para el clima de Coronado</h2></div>
+    <div class="cards">
+      <article class="card"><h3>Atención ágil, sin filas</h3><p>3 bahías de detallado y 1 bahía de lavado trabajando en paralelo para que no pierdas el día esperando.</p></article>
+      <article class="card"><h3>Seguro para tu pintura</h3><p>Usamos productos pH neutro que limpian a fondo sin resecar ni opacar el acabado.</p></article>
+      <article class="card"><h3>Especialistas en clima húmedo</h3><p>Sellados y repelentes pensados para la lluvia y el barro de Vázquez de Coronado: el agua resbala y la suciedad se va más fácil.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Cuánto tarda el servicio?</button>
+        <div class="faq-a"><p>Un lavado Express o de Protección toma entre 45 min y 1 h 30 min aprox. El hidrosellado ronda las 2 a 3 horas, y un detailing puede requerir medio día o el día completo según el estado del vehículo. Te damos la hora estimada al confirmar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Qué métodos de pago aceptan?</button>
+        <div class="faq-a"><p>SINPE Móvil, tarjetas de débito y crédito, y efectivo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Qué incluye el Lavado Hidrosellado?</button>
+        <div class="faq-a"><p>Descontaminación de la pintura y aplicación de un sellador de repelencia extrema al agua en carrocería y vidrios, ideal para la época lluviosa: mejora la visibilidad y mantiene el auto limpio por más tiempo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Necesito cita previa para el detailing?</button>
+        <div class="faq-a"><p>Sí, recomendamos agendar para detailing y servicios con pulido, así reservamos bahía y tiempo completo para tu vehículo. Los lavados se atienden según disponibilidad, pero con cita te aseguramos espacio.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand-line">Estética Automotriz <b>Coronado</b></p>
+      <p>San Antonio de Coronado, Costa Rica<br>200 m oeste del Servicentro El Trapiche</p>
+    </div>
+    <div>
+      <p class="foot-h">Horario</p>
+      <p>Lunes a sábado: 8:00 a.m. – 6:00 p.m.<br>Domingo: consultá disponibilidad</p>
+    </div>
+    <div class="foot-actions">
+      <a class="btn btn-wa btn-sm" data-wa href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      <a class="btn btn-ghost btn-sm" data-maps href="#" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+  <p class="copy">© <span id="year"></span> Estética Automotriz Coronado. Los precios son estimados y pueden variar según el estado del vehículo.</p>
+</footer>
+
+<div class="mobile-bar" id="mobileBar">
+  <div><small>Total estimado</small><strong id="barTotal">₡0</strong></div>
+  <a class="btn btn-primary btn-sm" href="#resumen" data-scroll>Ver resumen</a>
+</div>
+
+<a class="fab" data-wa href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.4 19.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4A10.6 10.6 0 0 1 16 5.4zm-4 5.2c-.3 0-.8.1-1.2.6-.4.5-1.5 1.5-1.5 3.6s1.5 4.2 1.7 4.4c.2.3 3 4.7 7.3 6.4 3.6 1.4 4.3 1.1 5.1 1 .8-.1 2.5-1 2.8-2 .4-1 .4-1.8.3-2-.1-.2-.4-.3-.8-.5l-2.700-1.300c-.4-.2-.6-.2-.9.200l-1.200 1.500c-.2.300-.5.300-.9.100-.4-.2-1.700-.6-3.200-2-1.200-1-2-2.300-2.200-2.700-.2-.4 0-.6.200-.8l.6-.7c.2-.2.300-.4.400-.7.100-.3.100-.5 0-.7l-1.200-3c-.3-.7-.6-.7-.9-.7z"/></svg>
+</a>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js"></script>
+</body>
+</html>
