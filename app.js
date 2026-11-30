@@ -2,8 +2,8 @@
 
 /* ============ CONFIGURACIÓN: editá solo esta sección ============ */
 const CONFIG = {
-  whatsapp: 'TU_NUMERO_SIN_ESPACIOS',      // 8 dígitos, sin +506 ni guiones. Ej: '88881234'
-  mapsLink: '[PEGAR_LINK_GOOGLE_MAPS]',     // Link de Google Maps o Waze
+  whatsapp: '62961009',      // 8 dígitos, sin +506 ni guiones. Ej: '88881234'
+  mapsLink: 'https://maps.app.goo.gl/TXnj2D9fkR1eWNJF8',     // Link de Google Maps o Waze
   negocio: 'Estética Automotriz Coronado'
 };
 
